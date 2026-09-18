@@ -5,109 +5,145 @@
 </div>
 
 <h3 align="center">
-Software Engineering Undergraduate | Full-Stack Developer | AI & Machine Learning Enthusiast
+Software Engineering Undergraduate | Software Engineer | Full-Stack Developer | AI/ML Enthusiast
 </h3>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=kaveeshaah&label=Profile%20Views&color=0e75b6&style=flat" alt="views" />
+  <img src="https://komarev.com/ghpvc/?username=kaveeshaah&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
 </p>
 
 ---
 
-## 🚀 About Me
+## 👩‍💻 About Me
 
-🎓 BSc (Hons) Software Engineering — Cardiff Metropolitan University
+🎓 Final-year BSc (Hons) Software Engineering undergraduate at Cardiff Metropolitan University
 
-💼 Software Engineer Intern at Sunquick Sri Lanka
+💼 Software Engineer Intern — Sunquick Sri Lanka, Digital Transformation Team
 
-🤖 Currently exploring Artificial Intelligence, Machine Learning, and Computer Vision
+💻 Interested in building scalable web applications, backend systems, and practical software solutions
 
-🌱 Learning TensorFlow, PyTorch, Cloud Technologies, and Advanced Backend Development
+🤖 Exploring Artificial Intelligence, Machine Learning, and Computer Vision
 
-💻 Experienced in Full-Stack Development using MERN Stack
+🌱 Currently developing my skills in Python, TensorFlow, PyTorch, cloud technologies, and backend engineering
 
-📍 Colombo, Sri Lanka
+⚛️ Experienced with React, Node.js, Express, PHP, CodeIgniter, REST APIs, MySQL, and MongoDB
 
-📫 Reach me: **[milanikaveesha.9@gmail.com](mailto:milanikaveesha.9@gmail.com)**
+📍 Sri Lanka
+
+📫 Reach me at **[milanikaveesha.9@gmail.com](mailto:milanikaveesha.9@gmail.com)**
 
 ---
 
-## 💡 Current Focus
+## 🚀 Current Focus
 
-* AI-Based Dental Disease Detection System
-* MERN Stack Web Applications
-* Machine Learning & Deep Learning
-* REST APIs & Backend Engineering
-* Cloud Computing & DevOps Fundamentals
+* 🤖 AI & Machine Learning
+* 🦷 AI-powered Dental Disease Detection using Computer Vision
+* 💻 Full-Stack Web Development
+* ⚙️ Backend Development & REST APIs
+* ☁️ Cloud Technologies & DevOps
+* 🐍 Python-based AI/ML development
+* 📚 Strengthening software engineering and system development skills
 
 ---
 
 ## 🛠️ Tech Stack
 
-### Languages
+### 💻 Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,java,javascript,php,c,cpp" />
+  <img src="https://skillicons.dev/icons?i=python,java,javascript,php,c,cpp" />
 </p>
 
-### Frontend
+### 🎨 Frontend
 
 <p>
-<img src="https://skillicons.dev/icons?i=html,css,react,tailwind,bootstrap" />
+  <img src="https://skillicons.dev/icons?i=html,css,react,tailwind,bootstrap" />
 </p>
 
-### Backend
+### ⚙️ Backend
 
 <p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,php" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,php" />
 </p>
 
-### Databases
+### 🗄️ Databases
 
 <p>
-<img src="https://skillicons.dev/icons?i=mysql,mongodb" />
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb" />
 </p>
 
-### AI / ML
+### 🤖 AI / Machine Learning
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch" />
+  <img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch" />
 </p>
 
-### Tools & Platforms
+### ☁️ Tools & Technologies
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,docker,figma,azure" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,docker,figma,azure" />
 </p>
+
+---
+
+## 📌 Featured Projects
+
+### 🦷 Dental-Vision
+
+**AI-Powered Dental Disease Detection and Diagnostic Support System**
+
+A computer vision-based system for detecting dental conditions from panoramic X-ray images.
+
+**Technologies:** React · Python · FastAPI · YOLOv8 · TensorFlow
+
+---
+
+### 🍳 FlavorFindr
+
+**Full-Stack Recipe Management Platform**
+
+A MERN stack web application for discovering, managing, and saving recipes.
+
+**Technologies:** React · Node.js · Express · MongoDB
+
+---
+
+### 🏨 OceanView Reservation
+
+**Java Web-Based Hotel Reservation System**
+
+A layered Java web application implementing reservation management, authentication, room availability, and database operations.
+
+**Technologies:** Java · JSP · Servlets · JDBC · MySQL · Tomcat
 
 ---
 
 ## 🏆 Certifications & Achievements
 
-🏅 CS50x – Harvard University
+🏅 CS50x — Harvard University
 
 🏅 Higher Diploma in Computing & Software Engineering
 
 🏅 Diploma in Information & Communication Technology
 
-🚀 Developed multiple Full-Stack and Academic Software Projects
+🚀 Developed multiple full-stack and software engineering projects
 
-🤖 Building AI-Powered Healthcare Solutions
+🤖 Developing an AI-powered computer vision project as my final-year project
 
 ---
 
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kaveeshaah&show_icons=true&theme=tokyonight&hide_border=true"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=kaveeshaah&show_icons=true&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kaveeshaah&layout=compact&theme=tokyonight&hide_border=true"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kaveeshaah&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=kaveeshaah&theme=tokyonight&hide_border=true"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=kaveeshaah&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
@@ -115,21 +151,23 @@ Software Engineering Undergraduate | Full-Stack Developer | AI & Machine Learnin
 ## 🌐 Connect With Me
 
 <p align="center">
-<a href="https://linkedin.com/in/YOUR-LINKEDIN">
-<img src="https://skillicons.dev/icons?i=linkedin" />
-</a>
 
 <a href="https://github.com/kaveeshaah">
-<img src="https://skillicons.dev/icons?i=github" />
+  <img src="https://skillicons.dev/icons?i=github" />
 </a>
 
-<a href="mailto:st20306071@outlook.cardiffmet.ac.uk">
-<img src="https://skillicons.dev/icons?i=gmail" />
+<a href="https://linkedin.com/in/YOUR-LINKEDIN">
+  <img src="https://skillicons.dev/icons?i=linkedin" />
 </a>
+
+<a href="mailto:[milanikaveesha.9@gmail.com](mailto:milanikaveesha.9@gmail.com)">
+  <img src="https://skillicons.dev/icons?i=gmail" />
+</a>
+
 </p>
 
 ---
 
-### ✨ Quote
+## 💭 Quote
 
 > "Building software today while creating intelligent systems for tomorrow."
