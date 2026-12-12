@@ -1,173 +1,185 @@
-# Hi 👋, I'm Milani Kaveesha
-
+<!-- ============ HEADER ============ -->
 <div align="center">
-  <img src="https://i.pinimg.com/originals/b3/26/51/b326517cd8ca44b939a1bee41a7f103c.gif" width="650" alt="Coding Girl"/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:6a11cb,100:f093fb&text=Milani%20Kaveesha&fontColor=ffffff&fontSize=50&fontAlignY=40&animation=fadeIn&v=2" width="100%" alt="header"/>
+
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=A78BFA&center=true&vCenter=true&width=720&height=45&lines=Hi+%F0%9F%91%8B+I'm+Milani+Kaveesha;Software+Engineering+Graduate+%F0%9F%8E%93;Full-Stack+Developer+%F0%9F%92%BB;QA+%26+Test+Automation+Engineer+%F0%9F%A7%AA;Building+reliable+software%2C+one+test+at+a+time" alt="Typing SVG" />
+</a>
+
+<br/>
+
+<img src="https://img.shields.io/badge/BSc%20(Hons)-Second%20Upper%20Class-8e54e9?style=for-the-badge&logo=googlescholar&logoColor=white" />
+<img src="https://img.shields.io/badge/Location-Sri%20Lanka-f093fb?style=for-the-badge&logo=googlemaps&logoColor=white" />
+<img src="https://img.shields.io/badge/Focus-QA%20%26%20Automation-6a11cb?style=for-the-badge&logo=selenium&logoColor=white" />
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=kaveeshaah&label=Profile%20Views&color=8e54e9&style=flat-square" alt="Profile Views" />
+
 </div>
 
-<h3 align="center">
-Software Engineering Undergraduate | Software Engineer | Full-Stack Developer | AI/ML Enthusiast
-</h3>
+<br/>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=kaveeshaah&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
-</p>
+<!-- ============ ABOUT ============ -->
+## ✨ About Me
 
----
+<table>
+<tr>
+<td width="60%" valign="top">
 
-## 👩‍💻 About Me
+🎓 **BSc (Hons) Software Engineering** graduate (Second Upper Class), Cardiff Metropolitan University
 
-🎓 Final-year BSc (Hons) Software Engineering undergraduate at Cardiff Metropolitan University
+💼 **Software Engineer Intern**, Sunquick Sri Lanka (Digital Transformation Team)
 
-💼 Software Engineer Intern — Sunquick Sri Lanka, Digital Transformation Team
+🧪 Building skills in **QA and test automation** with Selenium WebDriver, Java, and TestNG, with a focus on reliable, maintainable tests
 
-💻 Interested in building scalable web applications, backend systems, and practical software solutions
+💻 I enjoy building scalable web applications, backend systems, and practical software solutions
 
-🤖 Exploring Artificial Intelligence, Machine Learning, and Computer Vision
-
-🌱 Currently developing my skills in Python, TensorFlow, PyTorch, cloud technologies, and backend engineering
+🤖 Exploring AI, Machine Learning, and Computer Vision
 
 ⚛️ Experienced with React, Node.js, Express, PHP, CodeIgniter, REST APIs, MySQL, and MongoDB
 
-📍 Sri Lanka
+📫 **[milanikaveesha.9@gmail.com](mailto:milanikaveesha.9@gmail.com)**
 
-📫 Reach me at **[milanikaveesha.9@gmail.com](mailto:milanikaveesha.9@gmail.com)**
+</td>
+<td width="40%" valign="top">
 
----
+### 🌱 Currently Learning
 
-## 🚀 Current Focus
+```text
+> Selenium
+> Appium
+> Playwright
+```
 
-* 🤖 AI & Machine Learning
-* 🦷 AI-powered Dental Disease Detection using Computer Vision
-* 💻 Full-Stack Web Development
-* ⚙️ Backend Development & REST APIs
-* ☁️ Cloud Technologies & DevOps
-* 🐍 Python-based AI/ML development
-* 📚 Strengthening software engineering and system development skills
+### 🎯 Current Focus
 
----
+```text
+🧪 QA & Test Automation
+💻 Full-Stack Development
+⚙️ Backend & REST APIs
+🤖 AI / Machine Learning
+☁️ Cloud & DevOps
+```
 
+</td>
+</tr>
+</table>
+
+<br/>
+
+<!-- ============ TECH STACK ============ -->
 ## 🛠️ Tech Stack
+
+### 🧪 QA & Test Automation
+
+<img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white" />
+<img src="https://img.shields.io/badge/Appium-EE376D?style=for-the-badge&logo=appium&logoColor=white" />
+<img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" />
+<img src="https://img.shields.io/badge/TestNG-FF7F00?style=for-the-badge&logoColor=white" />
+<img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white" />
+<img src="https://img.shields.io/badge/Page%20Object%20Model-8e54e9?style=for-the-badge&logoColor=white" />
 
 ### 💻 Languages
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,java,javascript,php,c,cpp" />
-</p>
+<img src="https://skillicons.dev/icons?i=java,python,javascript,php,c,cpp&theme=dark" />
 
-### 🎨 Frontend
+### 🎨 Frontend &nbsp;|&nbsp; ⚙️ Backend &nbsp;|&nbsp; 🗄️ Databases
 
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,react,tailwind,bootstrap" />
-</p>
+<img src="https://skillicons.dev/icons?i=html,css,react,tailwind,bootstrap,nodejs,express,mysql,mongodb&theme=dark" />
 
-### ⚙️ Backend
+### 🤖 AI / ML &nbsp;|&nbsp; ☁️ Tools
 
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,php" />
-</p>
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,git,github,vscode,docker,figma,azure&theme=dark" />
 
-### 🗄️ Databases
+<br/>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,mongodb" />
-</p>
+<!-- ============ PROJECTS ============ -->
+## 🚀 Featured Projects
 
-### 🤖 AI / Machine Learning
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch" />
-</p>
+### 🧪 Selenium Test Automation Framework
+UI test automation for the Sauce Demo site using the **Page Object Model**, explicit waits, and TestNG assertions. Covers valid and invalid login scenarios.
 
-### ☁️ Tools & Technologies
+`Java` `Selenium` `TestNG` `Maven`
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,docker,figma,azure" />
-</p>
+🔗 [View on GitHub](https://github.com/kaveeshaah/selenium-demo)
 
----
-
-## 📌 Featured Projects
+</td>
+<td width="50%" valign="top">
 
 ### 🦷 Dental-Vision
+AI-powered dental disease detection and diagnostic support from panoramic X-ray images using computer vision. *(Final-year project)*
 
-**AI-Powered Dental Disease Detection and Diagnostic Support System**
+`React` `Python` `FastAPI` `YOLOv8` `TensorFlow`
 
-A computer vision-based system for detecting dental conditions from panoramic X-ray images.
-
-**Technologies:** React · Python · FastAPI · YOLOv8 · TensorFlow
-
----
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 ### 🍳 FlavorFindr
+Full-stack recipe management platform for discovering, managing, and saving recipes.
 
-**Full-Stack Recipe Management Platform**
+`React` `Node.js` `Express` `MongoDB`
 
-A MERN stack web application for discovering, managing, and saving recipes.
-
-**Technologies:** React · Node.js · Express · MongoDB
-
----
+</td>
+<td width="50%" valign="top">
 
 ### 🏨 OceanView Reservation
+Layered Java web application for reservations, authentication, room availability, and database operations.
 
-**Java Web-Based Hotel Reservation System**
+`Java` `JSP` `Servlets` `JDBC` `MySQL` `Tomcat`
 
-A layered Java web application implementing reservation management, authentication, room availability, and database operations.
+</td>
+</tr>
+</table>
 
-**Technologies:** Java · JSP · Servlets · JDBC · MySQL · Tomcat
+<br/>
 
----
+<!-- ============ EDUCATION ============ -->
+## 🏆 Education & Achievements
 
-## 🏆 Certifications & Achievements
+| | |
+|---|---|
+| 🎓 **BSc (Hons) Software Engineering** | Second Upper Class, Cardiff Metropolitan University |
+| 🏅 **Higher Diploma in Computing & Software Engineering** | Merit |
+| 🏅 **Diploma in Information & Communication Technology** | Distinction |
+| 🧪 **Selenium + TestNG Framework** | Built with the Page Object Model |
 
-🏅 CS50x — Harvard University
+<br/>
 
-🏅 Higher Diploma in Computing & Software Engineering
+<!-- ============ STATS ============ -->
+## 📊 GitHub Stats
 
-🏅 Diploma in Information & Communication Technology
+<div align="center">
 
-🚀 Developed multiple full-stack and software engineering projects
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=kaveeshaah&show_icons=true&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=f093fb&text_color=c9d1d9" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kaveeshaah&layout=compact&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9" />
 
-🤖 Developing an AI-powered computer vision project as my final-year project
+<img src="https://streak-stats.demolab.com/?user=kaveeshaah&theme=tokyonight&hide_border=true&background=0d1117&ring=a78bfa&fire=f093fb&currStreakLabel=a78bfa" />
 
----
+</div>
 
-## 📊 GitHub Statistics
+<br/>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kaveeshaah&show_icons=true&theme=tokyonight&hide_border=true" />
-</p>
+<!-- ============ CONNECT ============ -->
+## 🌐 Let's Connect
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kaveeshaah&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=kaveeshaah&theme=tokyonight&hide_border=true" />
-</p>
+<a href="https://github.com/kaveeshaah"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:milanikaveesha.9@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
----
+<br/><br/>
 
-## 🌐 Connect With Me
+*"Building software today while creating intelligent systems for tomorrow."*
 
-<p align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=120&color=0:f093fb,100:6a11cb&v=2" width="100%" alt="footer"/>
 
-<a href="https://github.com/kaveeshaah">
-  <img src="https://skillicons.dev/icons?i=github" />
-</a>
-
-<a href="https://linkedin.com/in/YOUR-LINKEDIN">
-  <img src="https://skillicons.dev/icons?i=linkedin" />
-</a>
-
-<a href="mailto:[milanikaveesha.9@gmail.com](mailto:milanikaveesha.9@gmail.com)">
-  <img src="https://skillicons.dev/icons?i=gmail" />
-</a>
-
-</p>
-
----
-
-## 💭 Quote
-
-> "Building software today while creating intelligent systems for tomorrow."
+</div>
